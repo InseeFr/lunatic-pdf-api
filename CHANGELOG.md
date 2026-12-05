@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.6.13] - 2026-12-04
+
+- fix cves by upgrading lot of deps
+
 ## [1.6.8] - 2026-10-28
 
 - fix cves by upgrading deps
